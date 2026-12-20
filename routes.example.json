@@ -1,0 +1,36 @@
+{
+  "owner": "你的名字",
+  "routes": [
+    {
+      "id": "diagram-svg",
+      "say": "画架构图、流程图、系统关系图",
+      "use": "专用 SVG 图表 Skill（而非位图生图）",
+      "where": "任何目录",
+      "level": "ask",
+      "form": "skill",
+      "added": "2026-12-21",
+      "basis": "示例路由：连续答应 3 次后管家会提议固定为直接做"
+    },
+    {
+      "id": "security-review",
+      "say": "准备公开代码或发布网站前",
+      "use": "先做密钥、隐私、路径与配置泄漏安全扫描",
+      "where": "任何目录",
+      "level": "fixed",
+      "form": "规矩",
+      "added": "2026-12-21",
+      "basis": "示例固定规矩：每次发布前直接执行"
+    },
+    {
+      "id": "frontend-design",
+      "say": "新建官网、落地页或改版界面",
+      "use": "反模板感前端设计 Skill（先定风格再写代码）",
+      "where": "前端项目目录",
+      "level": "ask",
+      "form": "skill",
+      "added": "2026-12-21",
+      "basis": "示例路由"
+    }
+  ],
+  "retired": []
+}

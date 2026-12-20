@@ -1,0 +1,8 @@
+# Personal runtime data (keep private, never commit personal habits/routes to public forks)
+routes.json
+ledger.jsonl
+习惯新增.md
+习惯档案.md
+*.tmp
+__pycache__/
+.DS_Store
